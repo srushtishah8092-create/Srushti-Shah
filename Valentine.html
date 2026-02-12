@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine My Love ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(#ffdde1,#ee9ca7);
+    overflow-x:hidden;
+    text-align:center;
+    color:#333;
+}
+
+.section{
+    padding:60px 20px;
+}
+
+.card{
+    background:white;
+    margin:auto;
+    max-width:500px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.2);
+}
+
+img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* Floating Hearts */
+.heart{
+    position: fixed;
+    bottom: -20px;
+    color:red;
+    font-size:20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform: translateY(0); opacity:1;}
+    100%{transform: translateY(-100vh); opacity:0;}
+}
+
+button{
+    background:#ff4b6e;
+    border:none;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+<source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<!-- Section 1 -->
+<div class="section">
+<div class="card">
+<img src="YOUR_PHOTO_HERE">
+
+<h1>Happy Valentine’s Day ❤️</h1>
+<p>You are my husband, my best friend and my forever love.</p>
+
+<button onclick="showLove()">Tap Here My Love 💕</button>
+<p id="message"></p>
+</div>
+</div>
+
+<!-- Section 2 -->
+<div class="section">
+<h2>Our Beautiful Journey ✨</h2>
+<p>
+From the day you entered my life,<br>
+You made everything brighter.<br>
+Every laugh, every hug, every memory with you<br>
+Is my favourite story.
+</p>
+</div>
+
+<!-- Section 3 -->
+<div class="section">
+<h2>My Promise ❤️</h2>
+<p>
+I promise to stand with you,<br>
+Love you endlessly,<br>
+And create countless memories together.
+</p>
+<h3>Forever Yours,<br> Srushti 💖</h3>
+</div>
+
+<script>
+function showLove(){
+document.getElementById("message").innerHTML =
+"I love you today, tomorrow & forever ❤️";
+}
+
+/* Floating hearts generator */
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.innerHTML="❤️";
+heart.className="heart";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+10)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove();},6000);
+},500);
+</script>
+
+</body>
+</html>
